@@ -1,0 +1,25 @@
+body {
+    background-color: #000f14;
+
+    color: azure;
+
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+h1 {
+    font-size: 70px;
+}
+
+button {
+    font-size: 20px;
+    padding: 18px;
+    border-radius: 20px;
+    border: None;
+    margin: 5px;
+    cursor:grab;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Login</title>
+        <link rel="stylesheet" href="styles.css" >
+    </head>
+    <body>
+        <h1>Login to continue</h1>
+        <h2>it ain't free sucka!</h2>
+
+        <h4>Enter mail id</h3>
+        <input type="text" placeholder="Enter mail id" id="userEmail">
+        <h4>Enter password</h3>
+        <input type="password" placeholder="Password" id="userPwd">
+
+        <button onclick="validateEmail()">Login</button>
+
+        <script>
+            function validateEmail() {
+                const email = document.getElementById("userEmail").value;
+                const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                const userPass = document.getElementById("userPwd").value;
+
+                if (!pattern.test(email)) {
+                    alert("Invalid email address");
+                } else if(userPass.length < 4) {
+                    alert("Password much be longer than 3 characters")
+                }
+            }
+        </script>
+    </body>
+</html>
